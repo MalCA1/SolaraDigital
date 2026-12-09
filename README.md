@@ -10,4 +10,4 @@ The contact buttons use a placeholder `hello@clubhousedigital.example` address. 
 
 ## Deploy
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site to GitHub Pages when changes are pushed to `main` or the current setup branch. It can also be started manually from the Actions tab. The workflow uploads only the HTML, CSS, and JavaScript files.
+The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site to the `gh-pages` branch when changes are pushed to `main` or the current setup branch. It can also be started manually from the Actions tab. Only the HTML, CSS, and JavaScript files are published.
