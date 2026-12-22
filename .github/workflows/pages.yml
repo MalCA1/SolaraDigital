@@ -24,7 +24,7 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir site
-          cp index.html styles.css script.js site/
+          cp index.html styles.css script.js robots.txt sitemap.xml site/
 
       - name: Publish to Pages branch
         uses: peaceiris/actions-gh-pages@v4

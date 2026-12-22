@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malca1.github.io/SolaraDigital/sitemap.xml
